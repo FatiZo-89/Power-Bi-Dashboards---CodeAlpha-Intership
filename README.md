@@ -43,8 +43,8 @@ This dashboard explores global real estate market trends through data analysis a
 
 ## Live Dashboards
 
-[Explore the three interactive dashboards on Power BI Service]([YOUR_POWER_BI_APP_LINK](https://app.powerbi.com/Redirect?action=OpenApp&appId=c44169c8-c582-4870-9be2-43bfcd344870&ctid=dae54ad7-43df-47b7-ae86-4ac13ae567af&experience=power-bi))
-
+Explore the three interactive dashboards on Power BI Service:
+https://app.powerbi.com/groups/me/apps/c44169c8-c582-4870-9be2-43bfcd344870/reports/71fcb000-94e1-45ba-93f5-75a169464b8c/f093532808eb936ebe0b?ctid=dae54ad7-43df-47b7-ae86-4ac13ae567af&experience=power-bi
 ---
 
 **Internship:** CodeAlpha  
